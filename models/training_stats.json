@@ -1,0 +1,22 @@
+{
+  "trained_at": "2026-06-15 18:32:58",
+  "elapsed_sec": 26.99,
+  "product_count": 2546,
+  "user_count": 3,
+  "vocab_size": 909,
+  "cf_nonzero": 4,
+  "cf_sparsity": 0.9994763026970411,
+  "models": [
+    "tfidf_model",
+    "cf_model",
+    "interest_model"
+  ],
+  "weights": {
+    "view": 1.0,
+    "time": 0.05,
+    "cart": 3.0,
+    "purchase": 5.0,
+    "search": 0.5
+  },
+  "interest_threshold": 3
+}

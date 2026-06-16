@@ -1,0 +1,97 @@
+[
+  {
+    "id": "admin_001",
+    "username": "admin",
+    "email": "admin@emobiles.com",
+    "password": "admin123",
+    "phone": "+91-9999999999",
+    "is_admin": true,
+    "created_at": "2026-06-15T16:13:37.066542",
+    "preferences": {},
+    "viewed_products": [],
+    "cart": [],
+    "wishlist": [],
+    "orders": []
+  },
+  {
+    "id": "u_demo_001",
+    "username": "demo",
+    "email": "demo@example.com",
+    "password": "demo123",
+    "name": "Demo User",
+    "avatar": "DU",
+    "interests": [
+      "Tecno",
+      "Apple"
+    ],
+    "viewed": [
+      63,
+      974,
+      48,
+      391,
+      201,
+      545,
+      1151,
+      79,
+      43
+    ],
+    "cart": [],
+    "searched": [
+      "samsung",
+      "samsung galaxy a13"
+    ],
+    "purchases": [
+      692,
+      2
+    ],
+    "category_views": {
+      "Samsung": 1,
+      "Apple": 4,
+      "Redmi": 1,
+      "Tecno": 3
+    },
+    "joined": "2026-06-15",
+    "orders": [
+      "ORD_20260615183002_1",
+      "ORD_20260615183438_2",
+      "ORD_20260615190930_3"
+    ]
+  },
+  {
+    "id": "u339936",
+    "username": "testuser",
+    "password": "test123",
+    "name": "Test User",
+    "email": "t@e.com",
+    "avatar": "TU",
+    "interests": [],
+    "viewed": [],
+    "cart": [],
+    "searched": [],
+    "purchases": [],
+    "category_views": {},
+    "joined": "2026-06-15"
+  },
+  {
+    "id": "u423350",
+    "username": "demo01",
+    "password": "demo01",
+    "name": "Raj Malhotra",
+    "email": "ytbychotu@gmail.com",
+    "avatar": "RM",
+    "interests": [],
+    "viewed": [
+      489,
+      75,
+      193
+    ],
+    "cart": [],
+    "searched": [],
+    "purchases": [],
+    "category_views": {
+      "Samsung": 2,
+      "Apple": 1
+    },
+    "joined": "2026-06-16"
+  }
+]

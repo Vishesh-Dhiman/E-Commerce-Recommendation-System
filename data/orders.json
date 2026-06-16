@@ -1,0 +1,118 @@
+[
+  {
+    "order_id": "ORD_20260615182535_0",
+    "user_id": "u_demo_001",
+    "items": [
+      {
+        "product_id": 63,
+        "product_name": "SAMSUNG Galaxy F14 5G (OMG Black, 128 GB)",
+        "quantity": 1,
+        "unit_price": 12990,
+        "total": 12990,
+        "image": "https://rukminim2.flixcart.com/image/312/312/xif0q/mobile/j/b/r/galaxy-f14-5g-sm-e146bzkhins-samsung-original-imagnzdkvrt2sxrq.jpeg?q=70"
+      },
+      {
+        "product_id": 692,
+        "product_name": "Tecno Camon 19 Neo (Ice Mirror, 6 GB)",
+        "quantity": 1,
+        "unit_price": 13995,
+        "total": 13995,
+        "image": "https://rukminim2.flixcart.com/image/312/312/xif0q/mobile/3/m/m/camon-19-neo-ch61-tecno-original-imagpm8cu5mm2dac.jpeg?q=70"
+      },
+      {
+        "product_id": 125,
+        "product_name": "Redmi Note 7 (Sapphire Blue, 64 GB)",
+        "quantity": 1,
+        "unit_price": 14999,
+        "total": 14999,
+        "image": "https://rukminim2.flixcart.com/image/312/312/k3xcdjk0pkrrdj/mobile-refurbished/5/w/6/redmi-note-7s-32-a-mzb7745in-mi-3-original-imafe48ru3s66sjd.jpeg?q=70"
+      }
+    ],
+    "total_price": 41984,
+    "delivery_address": "aedsrfhdtgjyrkuthjngbf retjykuj,ukjy retrht",
+    "phone": "0987654321",
+    "status": "pending",
+    "payment_method": "cod",
+    "created_at": "2026-06-15T18:25:35.657629",
+    "updated_at": "2026-06-15T18:25:35.657635"
+  },
+  {
+    "order_id": "ORD_20260615183002_1",
+    "user_id": "u_demo_001",
+    "items": [
+      {
+        "product_id": 63,
+        "product_name": "SAMSUNG Galaxy F14 5G (OMG Black, 128 GB)",
+        "quantity": 1,
+        "unit_price": 12990,
+        "total": 12990,
+        "image": "https://rukminim2.flixcart.com/image/312/312/xif0q/mobile/j/b/r/galaxy-f14-5g-sm-e146bzkhins-samsung-original-imagnzdkvrt2sxrq.jpeg?q=70"
+      },
+      {
+        "product_id": 692,
+        "product_name": "Tecno Camon 19 Neo (Ice Mirror, 6 GB)",
+        "quantity": 1,
+        "unit_price": 13995,
+        "total": 13995,
+        "image": "https://rukminim2.flixcart.com/image/312/312/xif0q/mobile/3/m/m/camon-19-neo-ch61-tecno-original-imagpm8cu5mm2dac.jpeg?q=70"
+      },
+      {
+        "product_id": 125,
+        "product_name": "Redmi Note 7 (Sapphire Blue, 64 GB)",
+        "quantity": 1,
+        "unit_price": 14999,
+        "total": 14999,
+        "image": "https://rukminim2.flixcart.com/image/312/312/k3xcdjk0pkrrdj/mobile-refurbished/5/w/6/redmi-note-7s-32-a-mzb7745in-mi-3-original-imafe48ru3s66sjd.jpeg?q=70"
+      }
+    ],
+    "total_price": 41984,
+    "delivery_address": "sdfthdgjyrkut6kuhng",
+    "phone": "0987654321",
+    "status": "pending",
+    "payment_method": "cod",
+    "created_at": "2026-06-15T18:30:02.675533",
+    "updated_at": "2026-06-15T18:30:02.675540"
+  },
+  {
+    "order_id": "ORD_20260615183438_2",
+    "user_id": "u_demo_001",
+    "items": [
+      {
+        "product_id": 48,
+        "product_name": "Redmi Note 7 (Onyx Black, 64 GB)",
+        "quantity": 1,
+        "unit_price": 14999,
+        "total": 14999,
+        "image": "https://rukminim2.flixcart.com/image/312/312/k3xcdjk0pkrrdj/mobile-refurbished/q/d/5/redmi-note-7s-32-u-mzb7744in-mi-3-original-imafe48yggp2za54.jpeg?q=70"
+      }
+    ],
+    "total_price": 14999,
+    "delivery_address": "egrteyrkutliukyjt tyuiul ty rthjye trtejyr",
+    "phone": "098765432123",
+    "status": "pending",
+    "payment_method": "cod",
+    "created_at": "2026-06-15T18:34:38.671371",
+    "updated_at": "2026-06-15T18:34:38.671375"
+  },
+  {
+    "order_id": "ORD_20260615190930_3",
+    "user_id": "u_demo_001",
+    "items": [
+      {
+        "product_id": 1546,
+        "product_name": "Tecno Spark 10 5G (Meta Black, 128 GB)",
+        "quantity": 1,
+        "unit_price": 13999,
+        "total": 13999,
+        "image": "https://rukminim2.flixcart.com/image/312/312/xif0q/mobile/o/s/m/spark-10-5g-k18-tecno-original-imagzrffzg7tcmmq.jpeg?q=70"
+      }
+    ],
+    "total_price": 13999,
+    "delivery_address": "aerse5tryujmhngbfv              teyrtdjyku jyhtgteyrutiyu        teyrtjy",
+    "phone": "0987654321",
+    "status": "pending",
+    "payment_method": "cod",
+    "created_at": "2026-06-15T19:09:30.217752",
+    "updated_at": "2026-06-15T19:09:30.217757"
+  }
+]
